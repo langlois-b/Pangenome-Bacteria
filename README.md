@@ -97,23 +97,23 @@ Example directory structure:
 
 ```text
 GROUP
-├──PROJECT/
-    ├── Output_Illumina/
-    │   └── RUN/
-    │       └── Fastq/
-    │           ├── Sample1_R1.fastq.gz
-    │           ├── Sample1_R2.fastq.gz
-    │           ├── Sample2_R1.fastq.gz
-    │           └── Sample2_R2.fastq.gz
-    │
-    └── Scripts/
-        ├── Config_Pipeline_Pangenome_Prokaryote_Template.sh
-        ├── P01_DeNovoAssembly_Annotation_Template.sh
-        ├── P02_Orthologs_Template.sh
-        ├── P03_MSA_QC_GeneTree_Template.sh
-        ├── P04_SelectionTest_Template.sh
-        ├── P05_COGclassifier_pangenome_Template.sh
-        └── List_samples_RUN.txt
+└── PROJECT/
+     ├── Output_Illumina/
+     │   └── RUN/
+     │       └── Fastq/
+     │           ├── Sample1_R1.fastq.gz
+     │           ├── Sample1_R2.fastq.gz
+     │           ├── Sample2_R1.fastq.gz
+     │           └── Sample2_R2.fastq.gz
+     │
+     └── Scripts/
+         ├── Config_Pipeline_Pangenome_Prokaryote_Template.sh
+         ├── P01_DeNovoAssembly_Annotation_Template.sh
+         ├── P02_Orthologs_Template.sh
+         ├── P03_MSA_QC_GeneTree_Template.sh
+         ├── P04_SelectionTest_Template.sh
+         ├── P05_COGclassifier_pangenome_Template.sh
+         └── List_samples_RUN.txt
   ```
 
 
